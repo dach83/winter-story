@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#183653">
+  <title>Сказка от Деда Мороза</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Georgia, 'Times New Roman', serif;
+      background: #e6edf2;
+      color: #23364e;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      min-height: 100svh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: clamp(12px, 4vw, 36px);
+      background: radial-gradient(ellipse at 50% 12%, #f8f3eb, #dce8f1 86%);
+    }
+
+    main {
+      width: min(100%, 530px);
+      min-height: clamp(480px, 130vw, 640px);
+      display: grid;
+      align-items: center;
+      justify-items: center;
+      overflow: hidden;
+      padding: clamp(128px, 36vw, 190px) clamp(27px, 9vw, 72px) 118px;
+      border: 1px solid #fff9ee;
+      border-radius: 22px;
+      background: #faf4e9 url('winter.png') center / 100% 100% no-repeat;
+      box-shadow: 0 22px 65px #19395726, 0 2px 6px #19395714;
+      text-align: center;
+    }
+
+    .greeting {
+      margin: 0 0 20px;
+      color: #62472d;
+      font-size: clamp(16px, 4.5vw, 20px);
+      font-style: italic;
+      line-height: 1.4;
+    }
+
+    h1 {
+      margin: 0;
+      font-weight: normal;
+      font-size: clamp(29px, 8.6vw, 51px);
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+      text-wrap: balance;
+    }
+
+    .flourish {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 21px auto 23px;
+      color: #8f633f;
+      font-size: 19px;
+    }
+
+    .flourish::before,
+    .flourish::after {
+      content: '';
+      width: min(56px, 14vw);
+      height: 1px;
+      background: #b89368;
+    }
+
+    .listen {
+      display: inline-flex;
+      min-height: 54px;
+      max-width: 100%;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 14px 23px;
+      border: 1px solid #54738f;
+      border-radius: 100px;
+      background: #193958;
+      color: #fffaf1;
+      box-shadow: 0 5px 13px #26466635;
+      text-decoration: none;
+      font-size: clamp(16px, 4.5vw, 19px);
+      line-height: 1.2;
+    }
+
+    .listen:hover { background: #244b6c; }
+    .listen:focus-visible { outline: 3px solid #9a6b38; outline-offset: 4px; }
+    .play {
+      width: 0;
+      height: 0;
+      border-top: 6px solid transparent;
+      border-bottom: 6px solid transparent;
+      border-left: 9px solid #f5dfb8;
+    }
+
+    @media (max-width: 350px) {
+      main { min-height: 450px; padding: 115px 22px 95px; }
+      .listen { padding-inline: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div>
+      <p class="greeting">Катя, твоя сказка здесь!</p>
+      <h1>Успеть до восхода солнца</h1>
+      <div class="flourish" aria-hidden="true">❄</div>
+      <a class="listen" href="https://www.litres.ru/audiobook/evgeniy-bedarev/uspet-do-voshoda-solnca-68828469/">
+        <span class="play" aria-hidden="true"></span>
+        Слушать на Литрес
+      </a>
+    </div>
+  </main>
+</body>
+</html>
